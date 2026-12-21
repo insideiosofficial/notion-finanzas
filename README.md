@@ -12,7 +12,7 @@
 <br>
 
 [![Descargar atajo](https://img.shields.io/badge/Descargar_atajo-007AFF?style=for-the-badge&logo=apple&logoColor=white)](https://www.icloud.com/shortcuts/0e9a0e7bcb134c979f88e4ae870fe9dc)
-[![Duplicar plantilla](https://img.shields.io/badge/Duplicar_plantilla-FFFFFF?style=for-the-badge&logo=notion&logoColor=black)](ENLACE_PLANTILLA_NOTION)
+[![Duplicar plantilla](https://img.shields.io/badge/Duplicar_plantilla-FFFFFF?style=for-the-badge&logo=notion&logoColor=black)](https://dashing-acapella-b03.notion.site/Control-de-Gastos-e-Ingresos-43dfa6fa0ce580fdae6cdbfd8dc56fae)
 
 </div>
 
@@ -59,7 +59,7 @@ La configuración inicial solo es necesaria la primera vez.
 
 Abre la siguiente plantilla.
 
-👉 [Duplicar plantilla de Notion](ENLACE_PLANTILLA_NOTION)
+👉 [Duplicar plantilla de Notion](https://dashing-acapella-b03.notion.site/Control-de-Gastos-e-Ingresos-43dfa6fa0ce580fdae6cdbfd8dc56fae)
 
 1. Inicia sesión en tu cuenta de Notion.
 2. Pulsa el botón Duplicar.
