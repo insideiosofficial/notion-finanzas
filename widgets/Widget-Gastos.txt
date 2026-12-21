@@ -1,7 +1,7 @@
 // Variables used by Scriptable.
 // These must be at the very top of the file. Do not edit.
 // icon-color: blue; icon-glyph: sf:wand.and.stars;
-// Widget Gastos 1.8.3 · isideIOS
+// Widget Gastos 1.8.3 · insideIOS
 // Ejecuta una vez en Scriptable. Nunca incluyas credenciales en el código.
 const VERSION = "2025-09-03";
 const KEY = "isideios.finanzas.v18." + Script.name();

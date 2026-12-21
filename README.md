@@ -331,8 +331,8 @@ consultar otros periodos.
 
 ⭐ Apoya el proyecto dejando una estrella en GitHub.
 
-[![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@isideios)
+[![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@insideIOS)
 
-Creado por **isideIOS**
+Creado por **insideIOS**
 
 </div>
