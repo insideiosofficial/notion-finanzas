@@ -1,8 +1,8 @@
+<p align="center">
+  <img src="./banner.png" alt="Control de Gastos e Ingresos" width="100%">
+</p>
+
 <div align="center">
-
-# 💰 Control de Gastos e Ingresos
-
-Registra tus gastos e ingresos desde tu iPhone directamente en Notion.
 
 ![iOS](https://img.shields.io/badge/iOS-Atajos-000000?style=for-the-badge&logo=apple&logoColor=white)
 ![Notion](https://img.shields.io/badge/Notion-Compatible-000000?style=for-the-badge&logo=notion&logoColor=white)
@@ -12,7 +12,7 @@ Registra tus gastos e ingresos desde tu iPhone directamente en Notion.
 <br>
 
 [![Descargar atajo](https://img.shields.io/badge/Descargar_atajo-007AFF?style=for-the-badge&logo=apple&logoColor=white)](https://www.icloud.com/shortcuts/0e9a0e7bcb134c979f88e4ae870fe9dc)
-[![Plantilla Notion](https://img.shields.io/badge/Duplicar_plantilla-FFFFFF?style=for-the-badge&logo=notion&logoColor=black)](ENLACE_PLANTILLA_NOTION)
+[![Duplicar plantilla](https://img.shields.io/badge/Duplicar_plantilla-FFFFFF?style=for-the-badge&logo=notion&logoColor=black)](ENLACE_PLANTILLA_NOTION)
 
 </div>
 
