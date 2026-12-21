@@ -13,7 +13,7 @@
 
 [![Descargar atajo](https://img.shields.io/badge/Descargar_atajo-007AFF?style=for-the-badge&logo=apple&logoColor=white)](https://www.icloud.com/shortcuts/0e9a0e7bcb134c979f88e4ae870fe9dc)
 [![Duplicar plantilla](https://img.shields.io/badge/Duplicar_plantilla-FFFFFF?style=for-the-badge&logo=notion&logoColor=black)](https://dashing-acapella-b03.notion.site/Control-de-Gastos-e-Ingresos-43dfa6fa0ce580fdae6cdbfd8dc56fae)
-
+[![Instalar widgets](https://img.shields.io/badge/Instalar_widgets-8957E5?style=for-the-badge&logo=javascript&logoColor=white)](./Widgets.md)
 </div>
 
 ---
@@ -39,6 +39,64 @@ Toda la información se registra en tu propio espacio de Notion.
 - 🔄 Restablecimiento de categorías.
 - 🔗 Reconfiguración de la conexión con Notion.
 - 🆓 Gratuito.
+- 📱 Widgets para la pantalla de inicio.
+- 📊 Comparativa de gastos mensuales.
+- 🎯 Presupuesto mensual personalizable.
+- 📈 Gráficos de gastos por categorías.
+- 🔄 Actualización de datos desde Notion.
+
+---
+
+## 📱 Widgets para iPhone
+
+Consulta tus gastos directamente desde la pantalla de inicio de tu iPhone gracias a la integración con Scriptable y Notion.
+
+<p align="center">
+  <img src="./widgets.png" alt="Widgets de gastos para iPhone" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Scriptable-Compatible-007AFF?style=for-the-badge&logo=javascript&logoColor=white">
+  <img src="https://img.shields.io/badge/Versión-1.8.3-007AFF?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Diseños-4-8957E5?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Precio-Gratis-34C759?style=for-the-badge">
+</p>
+
+### 🎨 Cuatro diseños, un solo script
+
+| Widget | Descripción |
+|:---|:---|
+| 📊 **Resumen mensual** | Consulta tus gastos actuales y compáralos con los dos meses anteriores. |
+| 🎯 **Presupuesto** | Establece un límite mensual y controla cuánto dinero te queda disponible. |
+| 📈 **Categorías · Barras** | Identifica en qué categorías estás gastando más dinero. |
+| 🍩 **Categorías · Círculo** | Visualiza la distribución porcentual de tus gastos mensuales. |
+
+### ⚙️ Funcionalidades
+
+- Cuatro diseños incluidos en un único script.
+- Presupuesto mensual personalizable.
+- Cambio de diseño desde Scriptable.
+- Posibilidad de utilizar varios widgets simultáneamente.
+- Importación de la configuración del atajo.
+- Almacenamiento del token en el llavero de Scriptable.
+- Consulta de los últimos datos guardados ante fallos temporales de conexión.
+
+<p align="center">
+  <a href="./Widgets.md">
+    <img src="https://img.shields.io/badge/Guía_de_instalación-007AFF?style=for-the-badge&logo=readme&logoColor=white">
+  </a>
+  <a href="./widgets/Widget-Gastos.js">
+    <img src="https://img.shields.io/badge/Ver_Script-181717?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+  <a href="./widgets/Widget-Gastos.txt">
+    <img src="https://img.shields.io/badge/Copiar_Código-34C759?style=for-the-badge&logo=javascript&logoColor=white">
+  </a>
+</p>
+
+> [!NOTE]
+> Los widgets son completamente opcionales. Puedes utilizar el atajo de gastos e ingresos sin instalar Scriptable.
+
+---
 
 ---
 
