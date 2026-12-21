@@ -11,7 +11,7 @@
 
 <br>
 
-[![Descargar atajo](https://img.shields.io/badge/Descargar_atajo-007AFF?style=for-the-badge&logo=apple&logoColor=white)](https://www.icloud.com/shortcuts/0e9a0e7bcb134c979f88e4ae870fe9dc)
+[![Descargar atajo](https://img.shields.io/badge/Descargar_atajo-007AFF?style=for-the-badge&logo=apple&logoColor=white)](https://www.icloud.com/shortcuts/e81dbf568034476d9677ffcf2d7f9a9d)
 [![Duplicar plantilla](https://img.shields.io/badge/Duplicar_plantilla-FFFFFF?style=for-the-badge&logo=notion&logoColor=black)](https://dashing-acapella-b03.notion.site/Control-de-Gastos-e-Ingresos-43dfa6fa0ce580fdae6cdbfd8dc56fae)
 [![Instalar widgets](https://img.shields.io/badge/Instalar_widgets-8957E5?style=for-the-badge&logo=javascript&logoColor=white)](./Widgets.md)
 </div>
@@ -177,7 +177,7 @@ Desde la conexión que acabas de crear:
 
 Desde tu iPhone, abre el siguiente enlace.
 
-👉 [Descargar atajo para iPhone](https://www.icloud.com/shortcuts/0e9a0e7bcb134c979f88e4ae870fe9dc)
+👉 [Descargar atajo para iPhone](https://www.icloud.com/shortcuts/e81dbf568034476d9677ffcf2d7f9a9d)
 
 Pulsa Añadir atajo y abre la aplicación Atajos.
 
