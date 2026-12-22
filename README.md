@@ -14,6 +14,9 @@
 [![Descargar atajo](https://img.shields.io/badge/Descargar_atajo-007AFF?style=for-the-badge&logo=apple&logoColor=white)](https://www.icloud.com/shortcuts/e81dbf568034476d9677ffcf2d7f9a9d)
 [![Duplicar plantilla](https://img.shields.io/badge/Duplicar_plantilla-FFFFFF?style=for-the-badge&logo=notion&logoColor=black)](https://dashing-acapella-b03.notion.site/Control-de-Gastos-e-Ingresos-43dfa6fa0ce580fdae6cdbfd8dc56fae)
 [![Instalar widgets](https://img.shields.io/badge/Instalar_widgets-8957E5?style=for-the-badge&logo=javascript&logoColor=white)](./Widgets.md)
+
+[![Ver tutorial en vídeo de insideIOS](https://img.shields.io/badge/Ver_tutorial-3%3A40-007AFF?style=for-the-badge&logo=quicktime&logoColor=white)](https://raw.githubusercontent.com/insideiosofficial/notion-finanzas/main/videos/insideIOS-David-Martin.mp4)
+
 </div>
 
 ---
