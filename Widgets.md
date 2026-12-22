@@ -1,5 +1,7 @@
 # 📊 Widgets de gastos para iPhone
 
+[Manual con capturas reales](./Guia.md#scriptable) · [Ver el vídeo](https://raw.githubusercontent.com/insideiosofficial/notion-finanzas/main/videos/insideIOS-David-Martin.mp4) · [Portada](./README.md)
+
 Consulta tus gastos de Notion desde la pantalla de inicio. Un único script incluye cuatro diseños y muestra los importes en euros.
 
 **Versión 1.8.3** · [Código para copiar](./widgets/Widget-Gastos.txt) · [Archivo JavaScript](./widgets/Widget-Gastos.js) · [Volver al proyecto](./README.md)
@@ -17,7 +19,7 @@ Consulta tus gastos de Notion desde la pantalla de inicio. Un único script incl
 1. Instala [Scriptable](https://scriptable.app/) en el iPhone.
 2. Abre el [código en texto plano](./widgets/Widget-Gastos.txt). Si aparece **Raw**, púlsalo. Selecciona y copia todo el código.
 3. En Scriptable, pulsa **+** y pega el código en el editor.
-4. Ponle el nombre **Widget Gastos** y guarda los cambios. Mantén ese nombre porque el script lo usa para encontrar tu configuración.
+4. Ponle el nombre **Widget-Gastos** y guarda los cambios. Si ya lo configuraste con otro nombre, conserva el que usaste y selecciónalo en los siguientes pasos. El nombre importa porque el script lo usa para encontrar tu configuración.
 5. Pulsa **▶** para ejecutarlo. Aparecerá el menú **Conectar Gastos**.
 
 ## 3. Conecta Notion
@@ -38,7 +40,7 @@ Si solo encuentras `GastosIngresos-Categorias.json`, ese archivo contiene las ca
 Si ya tienes un token con acceso de lectura a **Gastos**, ve directamente al punto 4.
 
 1. Abre el [portal de desarrolladores de Notion](https://app.notion.com/developers/connections) en el espacio donde duplicaste la plantilla. Para crear una conexión interna debes ser propietario del espacio.
-2. En **Developer connections → New connection**, escribe **Widget Gastos**, elige **API token** como método de autenticación y pulsa **Create connection**.
+2. En **Developer connections → New connection**, escribe **Widget-Gastos**, elige **API token** como método de autenticación y pulsa **Create connection**.
 3. En **Configuration**, deja habilitada solo la lectura de contenido para esta conexión dedicada al widget. En **Content access → Edit access**, selecciona tu base de datos **Gastos** y guarda el acceso. Vuelve a **Configuration** para copiar el token.
 4. En Scriptable, elige **Introducir datos a mano** y pega el token en **Token de Notion**.
 5. En tu copia de Notion, abre la tabla **📉 Gastos** como página completa mediante la flecha diagonal de la tabla. Pulsa **••• → Copiar enlace**. Evita copiar el enlace de la página general o el de **Ingresos**.
@@ -61,13 +63,13 @@ Cierra la vista previa con **×**. Para elegir otro diseño, vuelve a ejecutar e
 2. Pulsa **Editar → Añadir widget** y busca **Scriptable**.
 3. Elige el tamaño **mediano** para ver los gráficos completos. Pulsa **Añadir widget**.
 4. Mantén pulsado el widget y selecciona **Editar widget**.
-5. En **Script**, elige **Widget Gastos**. Deja **Parameter** vacío y toca fuera para guardar.
+5. En **Script**, elige **Widget-Gastos**. Deja **Parameter** vacío y toca fuera para guardar.
 
 [Ver las instrucciones de Apple para añadir widgets](https://support.apple.com/es-es/118610)
 
 ## 6. Elige el diseño
 
-Abre Scriptable y ejecuta **Widget Gastos**. Toca **Resumen**, **Presupuesto**, **Categorías · barras** o **Categorías · círculo**. El script guarda tu elección y abre una vista previa. Los widgets con **Parameter** vacío usarán ese diseño cuando se actualicen.
+Abre Scriptable y ejecuta **Widget-Gastos**. Toca **Resumen**, **Presupuesto**, **Categorías · barras** o **Categorías · círculo**. El script guarda tu elección y abre una vista previa. Los widgets con **Parameter** vacío usarán ese diseño cuando se actualicen.
 
 **¿Quieres ver varios diseños a la vez?** Añade otro widget de Scriptable, elige el mismo script y escribe un valor en **Parameter** para fijar su diseño.
 
